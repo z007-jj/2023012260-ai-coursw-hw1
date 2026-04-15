@@ -43,7 +43,7 @@ python play.py --agent1 minimax --agent2 random --size 5
 # Minimax vs MCTS
 python play.py --agent1 minimax --agent2 mcts --size 5
 ```
-2、关于图像化界面使用，先在输入行输入指令
+2、关于图像化界面使用，先在命令行输入指令
 ```bash
 python UI.py
 ```
